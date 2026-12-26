@@ -1,0 +1,9 @@
+# For coding agents (Claude Code, Codex and others)
+
+- **Asked to set up, clean or change a TV?** Read [skills/cleanyourtv-dirazur/SKILL.md](skills/cleanyourtv-dirazur/SKILL.md) and
+  follow it. Everything goes through `python3 skills/cleanyourtv-dirazur/scripts/kit.py`. Do not edit this repository for that.
+- **Asked to change this kit?** `scripts/kit.py` uses the Python standard library only, and must run on Python 3.9. The launcher's
+  code is a patch on a pinned CleanYourTV: see
+  [references/build.md](skills/cleanyourtv-dirazur/references/build.md). Run `python3 -m unittest discover tests` before you finish.
+- **Never commit** a TV's address, Wi-Fi name, screenshots, backups, wallpapers, or the Kodi sound pack.
+- `.claude/skills` and `.agents/skills` are links to `skills/`; edit the files there.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "CleanYourTV, Dirazur's version"
+  short_description: "Clean an Android TV and make its home screen yours"
+  default_prompt: "Use $cleanyourtv-dirazur to set up my TV."
