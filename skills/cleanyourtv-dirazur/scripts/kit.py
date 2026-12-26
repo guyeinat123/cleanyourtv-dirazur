@@ -295,7 +295,11 @@ def cmd_launcher(tv, args):
     if not built.exists() or sha256(built) != read(SKILL / "launcher/upstream.json")["apk_sha256"]:
         if "--own-build" not in args:
             raise Stop("The launcher there is not the one in this kit: run `kit.py setup`, or pass --own-build.", 2)
-    return tv.tool("bash", "launcher/build-and-install.sh", SKIP_BUILD="1")
+    status = tv.tool("bash", "launcher/build-and-install.sh", SKIP_BUILD="1")
+    if not status:
+        print("Now run `kit.py apply` for this TV's dock, wallpapers and countdowns. On an update, the order they arranged "
+              "with the remote comes back with it.")
+    return status
 
 
 def cmd_stock_home(tv, args):
@@ -423,6 +427,8 @@ def cmd_dock(tv, args):
     missing = [name for name in args if name not in installed]
     if missing:
         raise Stop("Not on this TV: " + ", ".join(missing), 2)
+    if read(tv.config, {}).get("dock_apps", args) != args:
+        print("Another dock: the TV will drop the order they arranged with the remote, for all the tiles.")
     edit(tv, lambda config: config.update(dock_apps=list(args), columns=len(args)))
     print("Dock:", ", ".join(args), "(send it with `apply`)")
 

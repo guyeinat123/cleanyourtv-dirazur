@@ -60,6 +60,9 @@ the dock), go straight to the matching part: steps 5 to 7, or [references/upgrad
 2. `kit apps`, then ask which four apps are the big tiles and in what order: `kit dock <package> ...`.
    Apps to keep off Home: `kit set hidden_apps '["package"]'`. The Live TV app, if the TV has one:
    `kit set live_tv_package <package>`, and hide its tile, because the Inputs menu offers it.
+3. **The order they make with the remote is theirs.** The TV keeps it through updates, but drops it when `dock_apps` changes.
+   On a TV that is in use, do not run `kit dock` to move one app: let them move it with the remote (hold OK on a tile). When
+   updating the launcher, run `kit apply` right after it; until then Home shows the default order.
 
 ## 4. The upgrades
 

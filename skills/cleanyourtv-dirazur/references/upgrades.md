@@ -19,6 +19,9 @@ with `kit set <key> <json>`, then `kit apply`. All other keys: `upstream/themes/
 
 - **The volume jumps to maximum with Spotify**, mostly after pausing or while holding the volume key. Spotify Connect writes its own
   volume back. `kit spotify-volume lock` stops it. In the log: `logcat -d | grep setStreamVolume` names the caller.
+- **The apps are in the wrong order after an update**: the settings have not been sent yet. `kit apply` brings the order they
+  made with the remote back, as long as `dock_apps` is the same list as before. That order cannot be read from the computer, so
+  take `kit shot` before an update.
 - **The player does not show**: `kit player status`. Spotify also reports nothing when the account is playing on another device.
 - **The countdown does not show**: music is on or paused (press ›), or it was closed with ✕ today.
 - **YouTube stops when you leave it.** The YouTube app does that; Spotify keeps playing.
