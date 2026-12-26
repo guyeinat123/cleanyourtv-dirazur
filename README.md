@@ -56,7 +56,8 @@
 </div>
 
 ```text
-תתקין לי את זה על הטלוויזיה, ותסביר לי כל שלב בפשטות: https://github.com/guyeinat123/cleanyourtv-dirazur
+תתקין לי את זה על הטלוויזיה ותסביר בפשטות
+https://github.com/guyeinat123/cleanyourtv-dirazur
 ```
 
 <div dir="rtl">
@@ -72,7 +73,7 @@
 **זה יהרוס לי את הטלוויזיה?** ה־AI עובד בזהירות: לא מוחק כלום, ושואל לפני שהוא מכבה משהו שאתם אולי צריכים. ובכל זאת, עד עכשיו זה
 נוסה על טלוויזיה אחת, TCL BeyondTV. בדגם אחר יכולות להיות הפתעות.
 
-**זה עולה כסף?** לא. צריך רק את Claude Code או את Codex.
+**זה עולה כסף?** הערכה עצמה חינם. ל־Claude Code או ל־Codex יכול להיות שתצטרכו מנוי.
 
 **מישהו רואה מה יש לי בטלוויזיה?** ההגדרות, הגיבוי וצילומי המסך נשמרים אצלכם במחשב ולא עולים לכאן. ה־AI שאתם משתמשים בו רואה את מה
 שהוא עובד עליו, כמו בכל שיחה איתו.
@@ -91,7 +92,8 @@ An AI does the work. You answer its questions and press OK on the remote. Open C
 Wi-Fi and paste:
 
 ```text
-Install this on my TV and explain every step simply: https://github.com/guyeinat123/cleanyourtv-dirazur
+Install this on my TV and explain every step simply
+https://github.com/guyeinat123/cleanyourtv-dirazur
 ```
 
 Works with Android TV and Google TV (Android 8 or newer), not with Samsung, LG, Roku or Fire TV. Tried on one TV so far, a TCL
