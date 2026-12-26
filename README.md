@@ -5,17 +5,30 @@
 ערכה שמנקה טלוויזיית Android ושמה עליה מסך בית נקי, מהיר ואישי. סוכן AI עושה את העבודה (Claude Code או Codex), ואתם רק עם השלט.
 בנויה על [CleanYourTV](https://github.com/Gathin23/cleanyourtv) של Gathin.
 
-## מה מקבלים
+## מה יש בפנים
 
-- ניקוי של פרסומות, מעקב ואפליקציות מיותרות. שום דבר לא נמחק, והכול אפשר להחזיר.
-- מסך בית בפונט Rubik, עם ארבע אפליקציות גדולות וזוהר בצבע של כל אפליקציה.
-- נגן קטן למה שמתנגן (ספוטיפיי, YouTube Music): עטיפה, השיר הקודם, עצירה, השיר הבא.
-- ספירות לאחור לדברים שאתם מחכים להם.
-- שעון גדול על רקע יפה אחרי 3 דקות בלי שלט.
-- רקעים שמתחלפים בערבוב, כל אחד בתורו, בלי חזרות.
-- צלילי ניווט, חסימת חלק מהפרסומות באפליקציות, תיקון לקפיצות הווליום של ספוטיפיי וטיימר שינה.
+| | |
+|---|---|
+| 🎬 **רקעים שאתם אוהבים** | סרטים, סדרות, משחקים, נופים. מתחלפים כל 5 דקות בערבוב, וכל אחד מקבל תור לפני שמשהו חוזר. |
+| ⏳ **ספירות לאחור** | כמה ימים נשארו לעונה, לסרט, להופעה או לטיסה. |
+| 🎵 **נגן על מסך הבית** | עטיפה, שם השיר, הקודם, עצירה, הבא. עובד עם ספוטיפיי ו־YouTube Music. |
+| 🕒 **שעון על כל המסך** | אחרי 3 דקות בלי שלט, על רקע אחר מזה שבמסך הבית. |
+| ✨ **זוהר בצבע האפליקציה** | האפליקציה שבוחרים זוהרת בצבע שלה, על פס זכוכית. |
+| 🔊 **צלילי ניווט** | בסגנון Apple TV, או רך, זכוכית ועץ. |
+| 🧹 **ניקוי אמיתי** | פרסומות, מעקב ואפליקציות מיותרות. שום דבר לא נמחק, והכול אפשר להחזיר. |
+| 🛡️ **פחות פרסומות באפליקציות** | בעזרת DNS חוסם. לא חוסם ב־YouTube. |
+| 🔉 **בלי קפיצות ווליום** | תיקון לטלוויזיות שספוטיפיי משנה בהן את העוצמה לבד. |
+| 😴 **טיימר שינה** | עוד אריח במסך הבית. |
 
-**לקראת הסוף הסוכן שואל אתכם מה אתם אוהבים ולמה אתם מחכים**, בודק תאריכים, מחפש רקעים ומראה לוח ממוספר. אתם עונים במספרים.
+## החלק הכי כיפי: בוחרים מלוח
+
+לקראת הסוף הסוכן שואל מה אתם אוהבים ולמה אתם מחכים. הוא בודק תאריכים, מחפש רקעים, ומראה אותם ממוספרים, עם האפליקציות והשעון במקום, כדי לראות איך זה ייראה באמת. אתם עונים "3, 5, 8".
+
+</div>
+
+![לוח רקעים ממוספר לבחירה](docs/board.jpg)
+
+<div dir="rtl">
 
 ## איך מתחילים
 
@@ -48,6 +61,9 @@ A kit that lets a coding agent (Claude Code or Codex) clean an Android TV and gi
 font, a now-playing player, countdowns, a wallpaper clock, shuffled wallpapers, navigation sounds, ad-blocking DNS, a fix for
 Spotify's volume jumps and a sleep timer. Near the end the agent asks what you love and what you are waiting for, checks the
 dates, and shows a numbered board of wallpapers to choose from.
+
+The picture above is the board the agent makes: numbered wallpapers with the app tiles and clock drawn in place, so you see
+what each would look like. You answer with numbers.
 
 Run the command above, start a new session and ask it to "set up my TV". For Android TV and Google TV from Android 8 on.
 Tried on one real TV so far, a TCL BeyondTV with Android 9, from a Mac.

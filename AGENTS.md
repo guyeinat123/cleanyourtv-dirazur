@@ -6,4 +6,5 @@
   code is a patch on a pinned CleanYourTV: see
   [references/build.md](skills/cleanyourtv-dirazur/references/build.md). Run `python3 -m unittest discover tests` before you finish.
 - **Never commit** a TV's address, Wi-Fi name, screenshots, backups, wallpapers, or the Kodi sound pack.
+  The one exception is `docs/`: the README's pictures, with free wallpapers only (credited in NOTICE.md) and no network name in view.
 - `.claude/skills` and `.agents/skills` are links to `skills/`; edit the files there.

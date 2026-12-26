@@ -53,6 +53,8 @@ class Package(unittest.TestCase):
         listed = subprocess.run(["git", "-C", str(ROOT), "ls-files", "-co", "--exclude-standard"], capture_output=True,
                                 text=True, check=True).stdout.splitlines()
         for name in listed:
+            if name.startswith("docs/"):   # the README's own pictures, made with free wallpapers (NOTICE.md)
+                continue
             self.assertFalse(re.search(r"\.(jpg|jpeg|png|webp|wav|thumb|full|pem)$|adbkey", name), name)
             data = (ROOT / name).read_bytes() if (ROOT / name).is_file() else b""
             if name.endswith(".apk"):
